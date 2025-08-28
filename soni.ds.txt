@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home">
+    <h2>Welcome!</h2>
+    <p>Hi, I’m <b>S.PAVITHRA</b>. >. I’m  currently persuving bachlor of computer application.</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a student BCA. I am provides foundational knowledge in areas like programming languages,
+      database management, web technologies, and computer networks
+
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-list">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Python</div>
+      <div class="skill">C Programming</div>
+    </div>
+  </section>
+
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>HTML</h3>
+        <p>a text-based approach to describing how content 
+        contained within an HTML file is structured.</p>
+      </div>
+      <div class="project-card">
+        <h3>CSS</h3>
+        <p>a stylesheet language used to describe the presentation of a document 
+        written in HTML or XML.</p>
+      </div>
+      <div class="project-card">
+        <h3>JAVASCRIPT</h3>
+        <p>a scripting language that enables you to create dynamically updating content,
+         control multimedia, animate images, and pretty much everything else.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="S.PAVITHRA" required>
+      <input type="email" id="email" placeholder="pavisuresh022@gmail.com" required>
+      <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="response"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>pavisuresh022@gmail.com© 2025 My Portfolio | Designed by Me</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+}
+header {
+  background: #222;
+  color: #fff;
+  padding: 15px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+header nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+header nav a:hover {
+  color: #ff9800;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+h1, h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* About Section */
+#about p {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.skill {
+  background: #ff9800;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+/* Projects */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.project-card:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+
+/* Contact Form */
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input, textarea, button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+button {
+  background: #ff9800;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+}
+button:hover {
+  background: #e68900;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+  margin-top: 20px;
+}
